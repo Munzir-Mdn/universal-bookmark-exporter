@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Universal Bookmark Exporter","version":"1.0.0","description":"Local bookmark management and export","permissions":["bookmarks","storage"],"optional_host_permissions":["https://*/*","http://*/*"],"action":{"default_title":"Bookmark Manager"},"background":{"service_worker":"background.js"}}
