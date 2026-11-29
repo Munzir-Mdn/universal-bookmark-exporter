@@ -1,0 +1,11 @@
+# Manual acceptance checklist (not yet executed)
+- Load unpacked in Chrome and Edge on Windows 11; verify no extension errors.
+- Create nested folders, Unicode titles, duplicate URLs and a formula-like title in a disposable profile.
+- Compare counts, search and folder filters against browser manager.
+- Open XLSX in Excel; verify literal formula-like title. Open CSV and inspect encoding.
+- Import HTML and JSON into a new folder; compare nesting and verify existing bookmarks unchanged.
+- Verify invalid JSON and javascript URLs are rejected before writes.
+- Edit and delete disposable bookmarks; verify cancellation and external updates.
+- Check a public link; deny permission, then grant permission; verify removal afterward.
+- Toggle theme, reload and verify persistence.
+- Test large libraries and keyboard navigation.
